@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\models\\createissuerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\models\\createissuerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\models\\githubissue.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\models\\githubissue.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\models\\githubrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\models\\githubrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\services\\interfaces\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\services\\interfaces\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\githubconnector.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\githubconnector.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\services\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|c:\\users\\tejasu\\source\\repos\\githubconnector\\githubconnector\\controllers\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1829C8A1-E7DF-8D8C-39AA-66F0AD19656C}|GitHubConnector\\GitHubConnector.csproj|solutionrelative:githubconnector\\controllers\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateIssueRequest.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\CreateIssueRequest.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Models\\CreateIssueRequest.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\CreateIssueRequest.cs",
+              "RelativeToolTip": "GitHubConnector\\Models\\CreateIssueRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:51:41.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GitHubIssue.cs.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\GitHubIssue.cs.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Models\\GitHubIssue.cs.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\GitHubIssue.cs.cs",
+              "RelativeToolTip": "GitHubConnector\\Models\\GitHubIssue.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:51:20.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\appsettings.json",
+              "RelativeDocumentMoniker": "GitHubConnector\\appsettings.json",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\appsettings.json",
+              "RelativeToolTip": "GitHubConnector\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-27T14:50:32.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubRepo.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\GitHubRepo.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Models\\GitHubRepo.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Models\\GitHubRepo.cs",
+              "RelativeToolTip": "GitHubConnector\\Models\\GitHubRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:50:56.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Services\\Interfaces\\IGitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Services\\Interfaces\\IGitHubService.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Services\\Interfaces\\IGitHubService.cs",
+              "RelativeToolTip": "GitHubConnector\\Services\\Interfaces\\IGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:52:34.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Program.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Program.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Program.cs",
+              "RelativeToolTip": "GitHubConnector\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:53:26.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GitHubConnector.csproj",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\GitHubConnector.csproj",
+              "RelativeDocumentMoniker": "GitHubConnector\\GitHubConnector.csproj",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\GitHubConnector.csproj",
+              "RelativeToolTip": "GitHubConnector\\GitHubConnector.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-27T14:49:12.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Services\\GitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Services\\GitHubService.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Services\\GitHubService.cs",
+              "RelativeToolTip": "GitHubConnector\\Services\\GitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:58:21.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GitHubController.cs",
+              "DocumentMoniker": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Controllers\\GitHubController.cs",
+              "RelativeDocumentMoniker": "GitHubConnector\\Controllers\\GitHubController.cs",
+              "ToolTip": "C:\\Users\\TejasU\\source\\repos\\GitHubConnector\\GitHubConnector\\Controllers\\GitHubController.cs",
+              "RelativeToolTip": "GitHubConnector\\Controllers\\GitHubController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:02:15.18Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
